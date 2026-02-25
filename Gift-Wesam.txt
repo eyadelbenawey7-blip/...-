@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هديتي لوسام 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ===== التصميم الأساسي ===== */
+body { margin:0; padding:0; font-family:'Cairo',sans-serif; background:#ffe6f0; color:#5b3c2a; scroll-behavior:smooth; }
+nav { position:fixed; top:0; width:100%; background:rgba(255,245,240,0.9); padding:15px 0; z-index:1000; }
+nav ul { display:flex; justify-content:center; list-style:none; padding:0; margin:0; }
+nav ul li { margin:0 15px; }
+nav ul li a { text-decoration:none; color:#d4a373; font-weight:bold; transition:0.3s; }
+nav ul li a:hover { color:#ff69b4; }
+
+.section { padding:100px 20px; text-align:center; }
+.fullscreen-bg { height:100vh; display:flex; justify-content:center; align-items:center;
+background: linear-gradient(rgba(255,240,245,0.9), rgba(255,245,240,0.9)), url('https://i.postimg.cc/XYT9JVT4/download-(1).jpg') center/cover no-repeat;
+}
+.overlay h1 { font-size:3em; color:#d4a373; margin-bottom:20px; }
+.overlay p { font-size:1.4em; }
+.fade-in { opacity:0; transform:translateY(20px); transition:opacity 1.2s ease, transform 1.2s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+
+.gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+.gallery-item img { width:100%; border-radius:15px; transition:0.4s; }
+.gallery-item img:hover { transform:scale(1.05); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+.gallery-item p { margin-top:8px; background:#fff0f5; padding:10px; border-radius:10px; font-size:0.9em; box-shadow:0 5px 10px rgba(0,0,0,0.1); }
+
+.messages-container p { background:#fff0f5; padding:15px 25px; margin:15px auto; border-radius:15px; max-width:650px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+
+.fullscreen-center { position:fixed; width:100%; height:100%; background:#ffe6f0; display:flex; justify-content:center; align-items:center; z-index:2000; }
+.password-box { text-align:center; background:#fff8f0; padding:40px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1); }
+.password-box input { padding:10px; width:260px; border-radius:10px; border:1px solid #d4a373; margin-top:15px; }
+.password-box button { margin-top:15px; padding:10px 22px; background:#d4a373; color:#fff; border:none; border-radius:10px; cursor:pointer; }
+.password-box button:hover { background:#ff69b4; }
+</style>
+</head>
+<body>
+
+<!-- شاشة الباسورد -->
+<div id="password-screen" class="fullscreen-center">
+    <div class="password-box">
+        <h2>أهلاً بيكي يا وسام 🌸</h2>
+        <input type="password" id="password-input" placeholder="اكتبي كلمة المرور">
+        <button id="password-btn">دخول</button>
+        <p id="password-error" style="color:red; display:none;">الباسورد غلط، جربي تاني 😅</p>
+    </div>
+</div>
+
+<!-- المحتوى بعد الباسورد -->
+<div id="main-content" style="display:none;">
+
+<nav>
+<ul>
+<li><a href="#home">الرئيسية</a></li>
+<li><a href="#about">عن وسام</a></li>
+<li><a href="#gallery">المعرض</a></li>
+<li><a href="#messages">رسائل & دعاء</a></li>
+</ul>
+</nav>
+
+<!-- Home -->
+<section id="home" class="section fullscreen-bg">
+<div class="overlay">
+<h1 class="fade-in">أهلاً بيكي يا وسام 💖</h1>
+<p class="fade-in">دي هديتك مني، كلها كلام صادق ودعاء من القلب ✨</p>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+<h2 class="fade-in">عن وسام</h2>
+<p class="fade-in">وسام، إنتي شخص هادي، لطيف، محترمة، ربنا يحفظك ويحققلك كل اللي نفسك فيه 🌷</p>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section">
+<h2 class="fade-in">المعرض</h2>
+<div class="gallery-grid">
+<div class="gallery-item fade-in">
+<a href="https://i.postimg.cc/Ss4xssq5/mʿqwl-ma-nʿwd-ahbab.jpg"><img src="https://i.postimg.cc/Ss4xssq5/mʿqwl-ma-nʿwd-ahbab.jpg" alt=""></a>
+<p>💞 ربنا يجعل أيامك كلها هادئة وطيبة ويحققلك اللي نفسك فيه.</p>
+</div>
+<div class="gallery-item fade-in">
+<a href="https://i.postimg.cc/8PcPsxQk/download-(11).jpg"><img src="https://i.postimg.cc/8PcPsxQk/download-(11).jpg" alt=""></a>
+<p>🌸 دعائي: ربنا يملأ قلبك فرح وسلام كل يوم بدون أي هم.</p>
+</div>
+<div class="gallery-item fade-in">
+<a href="https://i.postimg.cc/FzRmdk60/download-(10).jpg"><img src="https://i.postimg.cc/FzRmdk60/download-(10).jpg" alt=""></a>
+<p>✨ رسالة صادقة: مهما الأيام تبعدنا، دايمًا أتمنى ليكي كل خير.</p>
+</div>
+<div class="gallery-item fade-in">
+<a href="https://i.postimg.cc/CLRSwDks/mʿqwll.jpg"><img src="https://i.postimg.cc/CLRSwDks/mʿqwll.jpg" alt=""></a>
+<p>🌷 دعاء نصيب: ربنا يجمعنا بخير ويكتب لنا أيام حلوة مع بعض.</p>
+</div>
+</div>
+</section>
+
+<!-- Messages & دعاء -->
+<section id="messages" class="section">
+<h2 class="fade-in">رسائل & دعاء</h2>
+<div class="messages-container fade-in">
+<p>💌 رسالة صادقة: ربنا يخليكي بخير وسلام، ويحققلك كل اللي نفسك فيه بدون أي تعب.</p>
+<p>🌿 دعاء من القلب: ربنا يرزقك راحة البال وحياة هادية مليانة فرح وصحة وسعادة.</p>
+<p>✨ دعاء نصيب: ربي يجمعنا بخير لو كتب لنا نصيب سوا، ويكتب لنا أيام حلوة قدامنا.</p>
+<p>🌸 كل يوم بفكر في سلامتك وفرحتك، وربنا يجعل أيامك نور وهنا.</p>
+<p>💝 كل كلمة بحب فيها الخير ليكي، دعائي يبقى ليكي قبل ما يبقى لنفسي.</p>
+<p>🌺 ربنا يديم عليك الفرحة ويبعد عنك كل حزن وهم.</p>
+</div>
+</section>
+
+<!-- أغنية فضل شاكر -->
+<iframe width="100%" height="60" scrolling="no" frameborder="no" allow="autoplay" 
+src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1962968543&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false">
+</iframe>
+
+</div>
+
+<script>
+// الباسورد
+const PASSWORD="𝑰 𝑳𝑶𝑽𝑬 𝒀𝑶𝑼 𝑺𝑨𝑴𝑨𝑺𝑰𝑰𝑴𝑶𝑶𝑶";
+const ps=document.getElementById("password-screen");
+const mc=document.getElementById("main-content");
+const inp=document.getElementById("password-input");
+const btn=document.getElementById("password-btn");
+const err=document.getElementById("password-error");
+
+btn.addEventListener("click",()=>{
+    if(inp.value===PASSWORD){
+        ps.style.display="none";
+        mc.style.display="block";
+    } else { err.style.display="block"; }
+});
+
+// fade-in effects
+const faders=document.querySelectorAll('.fade-in');
+const appear=new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){ entry.target.classList.add('visible'); appear.unobserve(entry.target); }
+    });
+},{threshold:0.1});
+
+// observe fade-in
+faders.forEach(f=>appear.observe(f));
+
+// smooth scroll
+document.querySelectorAll('nav a').forEach(a=>{
+    a.addEventListener('click',e=>{
+        e.preventDefault();
+        document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+});
+</script>
+</body>
+</html>
